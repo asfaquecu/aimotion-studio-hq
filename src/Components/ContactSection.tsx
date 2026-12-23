@@ -4,7 +4,7 @@ import {
   PHONE_DISPLAY,
   PHONE_TEL_URL,
   WHATSAPP_CONTACT_URL,
-} from "../config/studio";
+} from "../Config/studio";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export function ContactSection() {
