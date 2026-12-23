@@ -4,7 +4,7 @@ import {
   BRAND_TAGLINE,
   STUDIO_MEDIA,
   WHATSAPP_HERO_URL,
-} from "../config/studio";
+} from "../Config/studio";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export function HeroSection() {
