@@ -15,7 +15,7 @@ export const videos = [
     id: "kids-fashion",
     title: "Kids Fashion",
     category: "Fashion",
-    mp4Url: "",
+    mp4Url: "/videos/kids-fashion.mp4",,
     posterUrl: "",
     label: SAMPLE_VIDEO_LABEL,
   },
