@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { NAV_ITEMS } from "../config/studio";
+import { NAV_ITEMS } from "../Config/studio";
 import { BrandLogo } from "./BrandLogo";
 
 export function Header() {
