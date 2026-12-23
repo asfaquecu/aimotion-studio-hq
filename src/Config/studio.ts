@@ -23,8 +23,8 @@ export const WHATSAPP_CONTACT_URL =
   "https://wa.me/8801773079065?text=Hi%20AIMOTION%20Studio%20HQ%2C%20I%27d%20like%20a%20sample%20video%20quote.";
 
 export const STUDIO_MEDIA = {
-  heroStudio: "/src/Assets/images/hero_studio_cinematography_1798037973510.jpg",
-  aboutSuite: "/src/Assets/images/about_production_suite_1798037974191.jpg",
+  heroStudio: heroStudioImage,
+  aboutSuite: aboutSuiteImage,
 } as const;
 
 export interface NavItem {
