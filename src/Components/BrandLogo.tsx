@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BRAND_NAME, LOGO_ASSET_URL } from "../config/studio";
+import { BRAND_NAME, LOGO_ASSET_URL } from "../Config/studio";
 
 interface BrandLogoProps {
   /** Override the centralized logo asset URL if needed. */
