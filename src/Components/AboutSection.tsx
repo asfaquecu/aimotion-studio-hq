@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Globe, Smartphone, Stamp } from "lucide-react";
-import { STUDIO_MEDIA } from "../config/studio";
+import { STUDIO_MEDIA } from "../Config/studio";
 
 const CAPABILITIES = [
   {
