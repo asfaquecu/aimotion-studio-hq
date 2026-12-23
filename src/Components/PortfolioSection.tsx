@@ -1,6 +1,6 @@
 import { Clapperboard } from "lucide-react";
-import { videos } from "../config/videos.js";
-import { WHATSAPP_BASE_URL } from "../config/studio";
+import { videos } from "../Config/videos.js";
+import { WHATSAPP_BASE_URL } from "../Config/studio";
 import { VideoCard, type VideoEntry } from "./VideoCard";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
