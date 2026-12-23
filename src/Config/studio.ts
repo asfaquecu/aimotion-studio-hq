@@ -1,3 +1,6 @@
+import heroStudioImage from "../Assets/images/hero_studio_cinematography_1798037973510.jpg";
+import aboutSuiteImage from "../Assets/images/about_production_suite_1798037974191.jpg";
+
 /**
  * AIMOTION Studio HQ — Centralized Brand & Navigation Constants
  *
