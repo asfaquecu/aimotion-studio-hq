@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #07152E;
+  --color-navy-light: #0D2044;
+  --color-charcoal: #0D1117;
+  --color-charcoal-elevated: #131922;
+  --color-electric: #2563EB;
+  --color-electric-hover: #1D4ED8;
+  --color-cyan-accent: #38BDF8;
+  --color-muted: #94A3B8;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1EBE5A;
+  --color-whatsapp-ink: #041F0F;
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #07152E;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #07152E;
+    color: #FFFFFF;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.studio-hero-scrim {
+  background:
+    linear-gradient(90deg, rgba(7, 21, 46, 0.96) 0%, rgba(7, 21, 46, 0.88) 44%, rgba(7, 21, 46, 0.56) 76%, rgba(7, 21, 46, 0.72) 100%),
+    linear-gradient(180deg, rgba(7, 21, 46, 0.72) 0%, rgba(7, 21, 46, 0.18) 38%, rgba(7, 21, 46, 0.94) 100%);
+}
+
+.studio-atmosphere-glow {
+  background:
+    radial-gradient(64% 56% at 18% 12%, rgba(37, 99, 235, 0.18) 0%, rgba(7, 21, 46, 0) 70%),
+    radial-gradient(48% 42% at 86% 78%, rgba(56, 189, 248, 0.09) 0%, rgba(7, 21, 46, 0) 72%);
+}
+
+.tabular-nums-strict {
+  font-variant-numeric: tabular-nums;
+}
