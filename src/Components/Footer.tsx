@@ -2,7 +2,7 @@ import {
   NAV_ITEMS,
   PHONE_DISPLAY,
   WHATSAPP_CONTACT_URL,
-} from "../config/studio";
+} from "../Config/studio";
 import { BrandLogo } from "./BrandLogo";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
