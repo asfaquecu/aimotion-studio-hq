@@ -1,6 +1,0 @@
-{
-  "name": "AIMOTION Studio HQ",
-  "description": "Commercial video production and creative digital solutions for local shops, boutiques, e-commerce sellers, and growing brands.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
