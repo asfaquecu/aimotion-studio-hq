@@ -31,7 +31,7 @@ export const videos = [
     id: "couple-fashion",
     title: "Couple Fashion Collections",
     category: "Collections",
-    mp4Url: "",
+    mp4Url: "/videos/couple-fashion.mp4",
     posterUrl: "",
     label: SAMPLE_VIDEO_LABEL,
   },
