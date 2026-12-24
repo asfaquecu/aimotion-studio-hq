@@ -39,7 +39,7 @@ export const videos = [
     id: "toys-games",
     title: "Toys & Games",
     category: "Retail",
-    mp4Url: "",
+    mp4Url: "/videos/toys-games.mp4",
     posterUrl: "",
     label: SAMPLE_VIDEO_LABEL,
   },
