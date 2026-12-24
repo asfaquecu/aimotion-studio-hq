@@ -47,7 +47,7 @@ export const videos = [
     id: "beauty-cosmetics",
     title: "Beauty & Cosmetics",
     category: "Beauty",
-    mp4Url: "",
+    mp4Url: "/videos/beauty-cosmetics.mp4",
     posterUrl: "",
     label: SAMPLE_VIDEO_LABEL,
   },
