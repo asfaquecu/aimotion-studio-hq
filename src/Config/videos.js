@@ -23,7 +23,7 @@ export const videos = [
     id: "clothing-fashion",
     title: "Clothing & Fashion",
     category: "Apparel",
-    mp4Url: "",
+    mp4Url: "/videos/clothing-fashion.mp4",
     posterUrl: "",
     label: SAMPLE_VIDEO_LABEL,
   },
