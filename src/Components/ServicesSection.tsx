@@ -1,8 +1,11 @@
+
 import {
   Film,
   LayoutGrid,
   ShoppingBag,
   SlidersHorizontal,
+  Code2,
+  PanelsTopLeft,
 } from "lucide-react";
 
 const SERVICES = [
@@ -34,6 +37,20 @@ const SERVICES = [
       "Promotional graphics, thumbnails and visual content for business social media pages.",
     Icon: LayoutGrid,
   },
+  {
+    number: "05",
+    title: "Custom Business App Development",
+    description:
+      "Custom, mobile-friendly web applications designed around the specific needs and workflows of shops, organizations, institutions and growing businesses.",
+    Icon: Code2,
+  },
+  {
+    number: "06",
+    title: "Business Management Systems",
+    description:
+      "Digital solutions for inventory, sales, customer management, online ordering, appointments, administration and business dashboards.",
+    Icon: PanelsTopLeft,
+  },
 ];
 
 export function ServicesSection() {
@@ -64,7 +81,11 @@ export function ServicesSection() {
             >
               <div className="flex items-center justify-between">
                 <span className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-[#07152E] border border-[#2563EB]/40 text-[#38BDF8]">
-                  <Icon className="w-5 h-5" strokeWidth={1.7} aria-hidden="true" />
+                  <Icon
+                    className="w-5 h-5"
+                    strokeWidth={1.7}
+                    aria-hidden="true"
+                  />
                 </span>
                 <span className="text-xs font-medium tracking-[0.08em] text-[#94A3B8] tabular-nums-strict">
                   {number}
