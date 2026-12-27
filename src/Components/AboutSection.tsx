@@ -1,10 +1,17 @@
+
 import { useState } from "react";
-import { Globe, Smartphone, Stamp } from "lucide-react";
+import {
+  Globe,
+  Smartphone,
+  Stamp,
+  Code2,
+  LayoutDashboard,
+} from "lucide-react";
 import { STUDIO_MEDIA } from "../Config/studio";
 
 const CAPABILITIES = [
   {
-    text: "Mobile-first 9:16 video formats.",
+    text: "Mobile-first 9:16 commercial videos.",
     Icon: Smartphone,
   },
   {
@@ -12,8 +19,16 @@ const CAPABILITIES = [
     Icon: Globe,
   },
   {
-    text: "Custom branding with client logo, shop name, address and phone number.",
+    text: "Custom video branding with client logos and business details.",
     Icon: Stamp,
+  },
+  {
+    text: "Custom mobile-friendly web applications for businesses and organizations.",
+    Icon: Code2,
+  },
+  {
+    text: "Digital management systems for inventory, sales, bookings and business operations.",
+    Icon: LayoutDashboard,
   },
 ];
 
@@ -33,6 +48,7 @@ export function AboutSection() {
             <p className="text-xs font-medium tracking-[0.14em] text-[#38BDF8] mb-3">
               About the Studio
             </p>
+
             <h2
               id="about-heading"
               className="font-display font-bold tracking-tight text-white text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.12]"
@@ -41,19 +57,25 @@ export function AboutSection() {
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-[#CBD5E1]">
-              AIMOTION Studio HQ is a commercial video production studio
-              combining AI-assisted visual production, creative direction and
-              professional editing to help shops, boutiques and growing
-              businesses present their products through engaging promotional
-              videos.
+              AIMOTION Studio HQ combines AI-assisted commercial video
+              production, creative direction and professional editing with
+              custom business application development. We help shops,
+              organizations, institutions and growing businesses present
+              their products, strengthen their digital presence and manage
+              their operations through practical digital solutions.
             </p>
 
             <ul className="mt-8 border-t border-white/10 divide-y divide-white/10">
               {CAPABILITIES.map(({ text, Icon }) => (
                 <li key={text} className="py-4 flex items-center gap-4">
                   <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#07152E] border border-[#2563EB]/35 text-[#38BDF8] shrink-0">
-                    <Icon className="w-4 h-4" strokeWidth={1.75} aria-hidden="true" />
+                    <Icon
+                      className="w-4 h-4"
+                      strokeWidth={1.75}
+                      aria-hidden="true"
+                    />
                   </span>
+
                   <span className="text-[15px] font-medium text-white leading-snug">
                     {text}
                   </span>
@@ -68,7 +90,7 @@ export function AboutSection() {
               {!imageError ? (
                 <img
                   src={STUDIO_MEDIA.aboutSuite}
-                  alt="AIMOTION Studio HQ dark commercial video editing and color grading suite"
+                  alt="AIMOTION Studio HQ commercial video editing and creative production suite"
                   loading="lazy"
                   referrerPolicy="no-referrer"
                   onError={() => setImageError(true)}
@@ -77,10 +99,11 @@ export function AboutSection() {
               ) : (
                 <div className="w-full h-full flex items-center justify-center p-8 bg-gradient-to-br from-[#0D2044] to-[#07152E]">
                   <p className="font-display text-lg font-medium text-[#94A3B8]">
-                    Commercial Editing &amp; Creative Direction Suite
+                    Creative Production & Digital Solutions
                   </p>
                 </div>
               )}
+
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07152E]/45 via-transparent to-transparent"
