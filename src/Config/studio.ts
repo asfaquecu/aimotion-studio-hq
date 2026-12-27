@@ -1,12 +1,9 @@
+
 import heroStudioImage from "../Assets/images/hero_studio_cinematography_1798037973510.jpg";
 import aboutSuiteImage from "../Assets/images/about_production_suite_1798037974191.jpg";
 
 /**
  * AIMOTION Studio HQ — Centralized Brand & Navigation Constants
- *
- * Replace `LOGO_ASSET_URL` with the path to the original AIMOTION Studio HQ
- * logo file (e.g., "/logo/aimotion-logo.png" placed inside `/public/logo/`).
- * While empty, the BrandLogo component renders a clean temporary monogram.
  */
 
 export const BRAND_NAME = "AIMOTION Studio HQ";
@@ -35,7 +32,8 @@ export interface NavItem {
 
 export const NAV_ITEMS: NavItem[] = [
   { id: "home", label: "Home", href: "#home" },
-  { id: "work", label: "Work", href: "#work" },
+  { id: "work", label: "Video Portfolio", href: "#work" },
+  { id: "apps", label: "Apps", href: "#apps" },
   { id: "experience", label: "Experience", href: "#experience" },
   { id: "services", label: "Services", href: "#services" },
   { id: "about", label: "About", href: "#about" },
