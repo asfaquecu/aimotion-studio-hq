@@ -1,6 +1,8 @@
+
 import { Header } from "./Components/Header";
 import { HeroSection } from "./Components/HeroSection";
 import { PortfolioSection } from "./Components/PortfolioSection";
+import { AppPortfolioSection } from "./Components/AppPortfolioSection";
 import { ExperienceSection } from "./Components/ExperienceSection";
 import { ServicesSection } from "./Components/ServicesSection";
 import { AboutSection } from "./Components/AboutSection";
@@ -22,6 +24,7 @@ export default function App() {
       <main id="main-content" className="flex-1 w-full">
         <HeroSection />
         <PortfolioSection />
+        <AppPortfolioSection />
         <ExperienceSection />
         <ServicesSection />
         <AboutSection />
